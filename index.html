@@ -25,7 +25,7 @@
     <span class="date">2025.03~2026.09</span>
   </div>
   <p class="tags">Nexacro · Java · Spring · eGovFrame · XML 매퍼 · Oracle SQL</p>
-  <p>각 구매 단계의 Nexacro 화면과 Java 조회·저장 로직을 개발하고, XML 매퍼에 Oracle SQL을 작성했습니다. 선행 단계의 처리 결과를 다음 단계에서 조회해 사용할 수 있도록 연계했습니다.</p>
+  <p>각 구매 단계의 Nexacro 화면과 Java 조회·저장 로직을 개발하고, XML 매퍼에 Oracle SQL을 작성했습니다. 선행 단계의 처리 결과를 후속 단계에서 조회할 수 있도록 연계했습니다. 구매요구에서는 유형별 필수 첨부파일을 확인하고 누락된 서류를 안내하는 검증 로직을 구현했습니다.</p>
   <figure>
     <figcaption>직접 개발한 구매 업무 범위</figcaption>
     <ol class="flow procurement"><li>구매요구</li><li>입찰</li><li>계약</li><li>검수</li><li>지급</li></ol>
@@ -38,11 +38,11 @@
 <section id="snu" class="sheet">
   <h2>기타 프로젝트 및 현장실습</h2>
   <div class="projecthead">
-    <div><h3>1.2 서울대학교 ERP 연계 연구행정시스템</h3><p>연구비 지출 · 식대 및 수당</p></div>
+    <div><h3>1.2 서울대학교 ERP 연계 연구행정시스템</h3><p>연구비 지출 및 공통 기능</p></div>
     <span class="date">2026.09–현재</span>
   </div>
   <p class="tags">WebSquare · Java · Spring · SQL</p>
-  <p>식대와 수당 관련 기능을 담당했습니다. 연구수당 지급 단계에서는 참여연구원 조회 SQL의 조건을 검토했습니다.</p>
+  <p>연구비 지출의 식대·수당 기능을 담당하고, 공통 화면의 이벤트와 선택 데이터 전달을 점검·수정했습니다. 연구수당 지급 단계에서는 참여연구원 조회 SQL의 조건을 검토했습니다.</p>
   <div id="kimm" class="subsection">
     <div class="projecthead">
       <div><h3>1.3 한국기계연구원 KRMS 고도화</h3><p>연구과제 내부 평가 기능 개발</p></div>
@@ -65,7 +65,7 @@
     <h3 class="icon-heading"><span class="line-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.65 3.58 3 8 3s8-1.35 8-3V5M4 12c0 1.65 3.58 3 8 3s8-1.35 8-3"/></svg></span><span>2.1 검수 물품 분할 및 자산 연계</span></h3>
     <p class="tags">전북대학교 · Java · XML 매퍼 · Oracle SQL</p>
     <div class="cols">
-      <div><h4>데이터 설계</h4><p>한 검수 물품의 수량이 여러 납품 장소나 자산으로 나뉘는 요구사항을 반영해 상세 테이블을 설계했습니다. 분할 단위별 수량, 납품 장소, 연결 자산을 저장하도록 구현했습니다.</p></div>
+      <div><h4>데이터 설계</h4><p>검수 물품을 납품 장소나 연결 자산에 따라 분할할 수 있도록 상세 테이블을 설계했습니다. 분할 단위별 수량, 납품 장소, 연결 자산을 저장하고, 지급 신청 이후 해당 정보가 자산 데이터와 연계되도록 구현했습니다.</p></div>
       <div><h4>자산 연결 및 저장</h4><p>분할 항목을 기존 등재 자산이나 동일 검수 건의 다른 자산에 연결하는 로직을 구현했습니다. 검수 물품을 분할 없이 처리하는 흐름도 지원했습니다.</p></div>
     </div>
   </article>
@@ -76,7 +76,7 @@
   </article>
   <article id="e-sign">
     <h3 class="icon-heading"><span class="line-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3M8 16l1-4 8-8a2.1 2.1 0 0 1 3 3l-8 8-4 1Zm7-10 3 3"/></svg></span><span>2.3 계약 문서 전자서명 연계</span></h3>
-    <p>계약서와 첨부 서류를 전자문서로 구성하고, Java에서 업체와 계약 담당자 정보를 서명자 목록으로 구성했습니다. SimpleSign으로 전자서명을 요청하고, 팝빌 카카오톡 알림과 이메일로 서명 요청을 발송하도록 연계했습니다.</p>
+    <p>계약서와 첨부 서류를 전자문서로 구성하고, Java에서 업체와 계약 담당자 정보를 서명자 목록으로 구성했습니다. SimpleSign으로 전자서명을 연계하고, 팝빌의 카카오 알림톡 API와 이메일을 통해 서명 요청을 발송하도록 구현했습니다.</p>
     <p>업체 서명 완료 콜백을 수신하면 담당자에게 확인 업무(To-do)를 생성해 문서 확인과 내부 날인으로 이어지도록 구현했습니다.</p>
   </article>
   <article id="krms-viewer" class="subsection">
