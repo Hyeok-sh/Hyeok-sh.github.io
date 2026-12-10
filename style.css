@@ -37,3 +37,5 @@ html{scroll-padding-top:100px}.nav{position:sticky;top:0;z-index:100;max-width:n
   .timeline>div{padding:4px 0}
   #profile .subsection{margin-top:16px;padding-top:10px}
 }
+
+@media print{#engineering{break-after:page}#profile{padding-top:0}}
