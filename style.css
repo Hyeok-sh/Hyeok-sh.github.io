@@ -40,3 +40,39 @@ html{scroll-padding-top:100px}.nav{position:sticky;top:0;z-index:100;max-width:n
 }
 
 @media print{#engineering{break-after:page}#profile{padding-top:0}}
+
+@media print{
+  #snu .subsection{margin-top:15px;padding-top:11px}
+  #snu .tags{margin-bottom:8px}
+  #engineering h2,#profile h2{margin-bottom:22px}
+  #engineering article{
+    border:1px solid var(--line);
+    border-radius:5px;
+    padding:20px 22px;
+    break-inside:avoid;
+  }
+  #engineering > .subsection.cols{
+    display:block;
+    border:0;
+    padding:0;
+    margin-top:18px;
+  }
+  #engineering #e-sign{margin-top:18px}
+  #engineering article > p:not(.tags){margin-top:8px}
+  #profile .skills{
+    grid-template-columns:1fr;
+    gap:0;
+  }
+  #profile .skills > div{
+    display:grid;
+    grid-template-columns:100px 1fr;
+    column-gap:14px;
+    row-gap:3px;
+    padding:13px 8px;
+    break-inside:avoid;
+  }
+  #profile .skills h4{grid-row:span 2;margin:0}
+  #profile .skills p{grid-column:2}
+  #profile .subsection{margin-top:24px;padding-top:17px}
+  #profile .timeline > div{padding:10px 0}
+}
