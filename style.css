@@ -15,10 +15,11 @@ html{scroll-padding-top:100px}.nav{position:sticky;top:0;z-index:100;max-width:n
   .procurement{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
   .hero h1 em{font-size:.65em}
 }
-@page{size:A4 portrait;margin:14mm 16mm}
+@page{size:A4 portrait;margin:24mm 16mm 16mm}
 @media print{
   body{font-size:10.5pt;line-height:1.6}
   .sheet{padding:0}
+  .herofoot,footer a{display:none}
   .hero h1{font-size:34pt}
   .hero .lead{margin-top:14px}
   .hero .facts{margin-top:24px}
