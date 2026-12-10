@@ -127,3 +127,10 @@ html{scroll-padding-top:100px}.nav{position:sticky;top:0;z-index:100;max-width:n
   #engineering .icon-heading{gap:8px}
   #profile .skills .icon-heading{align-self:start;gap:5px}
 }
+
+@media print{
+  .toc-grid{grid-template-columns:1fr;gap:10px}
+  .toc-group{break-inside:avoid}
+  .toc-group .toc-title{margin-bottom:2px}
+  .toc-group > a:not(.toc-title){padding-left:23px}
+}
