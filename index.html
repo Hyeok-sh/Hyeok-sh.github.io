@@ -16,7 +16,7 @@
   <div><small>업무 영역</small><strong>구매·자산·연구행정</strong><p>신규 구축 및 기존 기능 개선</p></div>
   <div><small>핵심 기술</small><strong>Java · Oracle SQL</strong><p>Spring · Nexacro · WebSquare</p></div>
 </div>
-<div id="contents" class="contents"><div class="toc-heading"><div><h2>목차</h2></div></div><div class="toc-grid"><div class="toc-group"><a class="toc-title" href="#work"><span>01</span><strong>프로젝트 수행 이력</strong><i>↗</i></a><a href="#work">1.1 전북대학교 차세대 연구지원시스템</a><a href="#snu">1.2 서울대학교 ERP 연계 연구행정시스템</a><a href="#kimm">1.3 한국기계연구원 KRMS 고도화</a><a href="#internship">1.4 대학 LMS · O365 연계</a></div><div class="toc-group"><a class="toc-title" href="#engineering"><span>02</span><strong>주요 기능 구현 및 문제 해결</strong><i>↗</i></a><a href="#procurement">2.1 검수 물품 분할 및 자산 연계</a><a href="#import-agency">2.2 수입대행 업체 계정 및 권한 처리</a><a href="#e-sign">2.3 계약 문서 전자서명 연계</a></div><div class="toc-group"><a class="toc-title" href="#profile"><span>03</span><strong>기술 역량 및 경력</strong><i>↗</i></a><a href="#profile">3.1 실무 활용 기술</a><a href="#career">3.2 경력 및 교육 · 자격증</a></div></div></div><div class="herofoot"><a href="#work">프로젝트 수행 이력 ↓</a><span>hyeok-sh.github.io</span></div>
+<div id="contents" class="contents"><div class="toc-heading"><div><h2>목차</h2></div></div><div class="toc-grid"><div class="toc-group"><a class="toc-title" href="#work"><span>01</span><strong>프로젝트 수행 이력</strong><i>↗</i></a><a href="#work">1.1 전북대학교 차세대 연구지원시스템</a><a href="#snu">1.2 서울대학교 ERP 연계 연구행정시스템</a><a href="#kimm">1.3 한국기계연구원 KRMS 고도화</a><a href="#internship">1.4 대학 LMS · O365 연계</a></div><div class="toc-group"><a class="toc-title" href="#engineering"><span>02</span><strong>주요 기능 구현 및 문제 해결</strong><i>↗</i></a><a href="#procurement">2.1 검수 물품 분할 및 자산 연계</a><a href="#import-agency">2.2 수입대행 업체 계정 및 권한 처리</a><a href="#e-sign">2.3 계약 문서 전자서명 연계</a><a href="#krms-viewer">2.4 연구과제 평가 화면과 바오뷰 연계</a></div><div class="toc-group"><a class="toc-title" href="#profile"><span>03</span><strong>기술 역량 및 경력</strong><i>↗</i></a><a href="#profile">3.1 실무 활용 기술</a><a href="#career">3.2 경력 및 교육 · 자격증</a></div></div></div><div class="herofoot"><a href="#work">프로젝트 수행 이력 ↓</a><span>hyeok-sh.github.io</span></div>
 </section>
 <section id="work" class="sheet">
   <h2>프로젝트 수행 이력</h2>
@@ -49,7 +49,7 @@
       <span class="date">2026.01–2026.02</span>
     </div>
     <p class="tags">Nexacro · Java · Spring · Oracle</p>
-    <p>과제별 평가 내역을 왼쪽 목록에 배치하고, 선택한 과제의 첨부 문서를 내장 뷰어에서 열람하도록 구현했습니다. 평가자가 첨부 자료를 검토하고 같은 화면에서 평가를 진행할 수 있도록 연결했습니다.</p>
+    <p>과제 평가 화면에 문서 뷰어 바오뷰를 연계했습니다. 평가자가 첨부 문서 검토와 과제 평가를 한 화면에서 진행하도록 구현했습니다.</p>
   </div>
   <div id="internship" class="subsection">
     <div class="projecthead">
@@ -76,8 +76,12 @@
   </article>
   <article id="e-sign">
     <h3>2.3 계약 문서 전자서명 연계</h3>
-    <p>계약서와 첨부 서류를 전자문서로 구성하고, 등록된 업체 정보를 바탕으로 카카오톡과 이메일로 서명 요청을 발송하도록 연계했습니다. 전자서명에는 SimpleSign을, 카카오톡 알림에는 팝빌을 사용했습니다.</p>
+    <p>계약서와 첨부 서류를 전자문서로 구성하고, Java에서 업체와 계약 담당자 정보를 서명자 목록으로 구성했습니다. SimpleSign으로 전자서명을 요청하고, 팝빌 카카오톡 알림과 이메일로 서명 요청을 발송하도록 연계했습니다.</p>
     <p>업체 서명 완료 콜백을 수신하면 담당자에게 확인 업무(To-do)를 생성해 문서 확인과 내부 날인으로 이어지도록 구현했습니다.</p>
+  </article>
+  <article id="krms-viewer" class="subsection">
+    <h3>2.4 연구과제 평가 화면과 바오뷰 연계</h3>
+    <p>한국기계연구원 KRMS에서 과제별 평가 내역을 왼쪽 목록에 배치하고, 선택한 과제의 첨부 문서를 같은 화면의 바오뷰에서 열람하도록 연계했습니다. 평가자가 첨부 자료를 검토한 뒤 화면을 벗어나지 않고 해당 과제의 평가를 진행할 수 있도록 구현했습니다.</p>
   </article>
   </div>
 </section>
