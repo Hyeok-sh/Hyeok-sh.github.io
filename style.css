@@ -76,3 +76,18 @@ html{scroll-padding-top:100px}.nav{position:sticky;top:0;z-index:100;max-width:n
   #profile .subsection{margin-top:24px;padding-top:17px}
   #profile .timeline > div{padding:10px 0}
 }
+
+@page{
+  @top-left{content:""}
+  @bottom-right{
+    content:counter(page) " / " counter(pages);
+    color:#536579;
+    font:9pt Arial,sans-serif;
+  }
+}
+@media print{
+  .hero h1,.sheet > h2{
+    border-left:3px solid var(--blue);
+    padding-left:12px;
+  }
+}
